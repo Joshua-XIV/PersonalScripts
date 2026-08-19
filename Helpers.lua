@@ -67,6 +67,10 @@ function GetZoneId()
  return Svc.ClientState.TerritoryType
 end
 
+function HomeWorldSelf()
+  return Entity.Player.HomeWorld
+end
+
 function Lifestream(message)
   Command("li", message)
   Wait(1)
