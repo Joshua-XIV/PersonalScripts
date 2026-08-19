@@ -1,4 +1,5 @@
 import ("System.Numerics")
+local Worlds = require("Worlds")
 
 function BeginTradingQueue()
   IPC.Dropbox.BeginTradingQueue()
@@ -40,9 +41,9 @@ end
 function GetCharacterName(world)
   if Entity.Player and Entity.Player.Name then
     if world then
-      return Entity.Player.Name .. "@" .. worldLookup[Entity.Player.HomeWorld]
+      return Entity.Player.Name .. "@" .. Worlds.worldLookup[Entity.Player.HomeWorld]
     end
-      return Entity.Player.Name
+    return Entity.Player.Name
   end
   return false
 end
